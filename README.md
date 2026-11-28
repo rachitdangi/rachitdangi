@@ -26,5 +26,5 @@
 
 ## Connect With Me
 
-- LinkedIn: [linkedin.com/in/rachit-dangi-063388431]
+- LinkedIn: [https://www.linkedin.com/in/rachit-dangi-063388431?utm_source=share_via&utm_content=profile&utm_medium=member_android]
 - Email: [Rachitdangi98125@gmail.com]
